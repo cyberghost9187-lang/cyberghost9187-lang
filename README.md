@@ -1,16 +1,43 @@
-## Hi there 👋
+<a href="https://md-yasir-arafath.vercel.app/"><img src="./assets/header.svg" width="100%" alt="I design products, then build tools to check them. Md. Yasir Arafath, UI/UX and product designer in Dhaka."></a>
 
-<!--
-**cyberghost9187-lang/cyberghost9187-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Yasir. I design the screens behind support tickets, hotel bookings, courses and busy WhatsApp inboxes, mostly for SaaS teams. I have a computer science degree, so when a design question needs a tool I can't find, I build one.
 
-Here are some ideas to get you started:
+[Portfolio](https://md-yasir-arafath.vercel.app/) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/md-yasir-arafath/) &nbsp;/&nbsp; [Behance](https://www.behance.net/mdyasirarafath) &nbsp;/&nbsp; [Dribbble](https://dribbble.com/md-yasir-arafath) &nbsp;/&nbsp; [Email](mailto:yasir.uiuxdesign@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools you can use today
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://three-rules-mu.vercel.app/"><img src="./assets/three-rules.svg" width="100%" alt="Open Three Rules"></a>
+      <p>Paste a link to a Figma frame. It checks text contrast, target size and visible focus against WCAG 2.2 AA, then tells you how to fix each problem.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fitts-law-calculator.vercel.app/"><img src="./assets/fittslab.svg" width="100%" alt="Open FittsLab"></a>
+      <p>Find out how hard a button is to hit. Set its size, distance and device, and get a difficulty score with a suggested fix.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ux-insight-lab.vercel.app/"><img src="./assets/ux-insight-lab.svg" width="100%" alt="Open UX Insight Lab"></a>
+      <p>Run a small UX study from one link: surveys, click maps, five-second tests, card sorting and tree testing.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hueform-five.vercel.app/"><img src="./assets/hueform.svg" width="100%" alt="Open Hueform"></a>
+      <p>Start with one brand color. Build the full scale, check contrast, preview it on a real interface and export the tokens.</p>
+    </td>
+  </tr>
+</table>
+
+## Product work
+
+| Product | What I designed | Platform |
+| :-- | :-- | :-- |
+| [**OvoWpp**](https://md-yasir-arafath.vercel.app/work/ovowpp/) | A WhatsApp CRM with campaigns, chatbots and a shared inbox | Web, Android, iOS |
+| [**ViserDesk**](https://md-yasir-arafath.vercel.app/work/viserdesk/) | Customer and agent sides of a multilingual helpdesk | Web |
+| [**ViserHotel**](https://md-yasir-arafath.vercel.app/work/viser-hotel/) | Guest booking, plus the admin screens hotel staff use | Web |
+| [**Vdemy**](https://md-yasir-arafath.vercel.app/work/vdemy/) | Course discovery, learner dashboard and instructor workspace | Web |
+
+I work in Figma and hand off to developers in terms they can build from.
+
+**Have a product that needs clearer screens?** Write to me at [yasir.uiuxdesign@gmail.com](mailto:yasir.uiuxdesign@gmail.com).
