@@ -2,7 +2,30 @@
 
 I'm Yasir. I design the screens behind support tickets, hotel bookings, courses and busy WhatsApp inboxes, mostly for SaaS teams. I have a computer science degree, so when a design question needs a tool I can't find, I build one.
 
-[Portfolio](https://md-yasir-arafath.vercel.app/) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/md-yasir-arafath/) &nbsp;/&nbsp; [Behance](https://www.behance.net/mdyasirarafath) &nbsp;/&nbsp; [Dribbble](https://dribbble.com/md-yasir-arafath) &nbsp;/&nbsp; [Email](mailto:yasir.uiuxdesign@gmail.com)
+<table>
+  <tr>
+    <td width="20%" valign="top">
+      <a href="https://md-yasir-arafath.vercel.app/"><img src="./assets/link-portfolio.jpg" width="100%" alt="Portfolio"></a>
+      <p>Case&nbsp;studies</p>
+    </td>
+    <td width="20%" valign="top">
+      <a href="https://www.linkedin.com/in/md-yasir-arafath/"><img src="./assets/link-linkedin.jpg" width="100%" alt="LinkedIn"></a>
+      <p>Let's&nbsp;connect</p>
+    </td>
+    <td width="20%" valign="top">
+      <a href="https://www.behance.net/mdyasirarafath"><img src="./assets/link-behance.jpg" width="100%" alt="Behance"></a>
+      <p>Full&nbsp;projects</p>
+    </td>
+    <td width="20%" valign="top">
+      <a href="https://dribbble.com/md-yasir-arafath"><img src="./assets/link-dribbble.jpg" width="100%" alt="Dribbble"></a>
+      <p>Design&nbsp;shots</p>
+    </td>
+    <td width="20%" valign="top">
+      <a href="mailto:yasir.uiuxdesign@gmail.com"><img src="./assets/link-email.jpg" width="100%" alt="Email"></a>
+      <p>Write&nbsp;to&nbsp;me&nbsp;</p>
+    </td>
+  </tr>
+</table>
 
 ## Tools you can use today
 
