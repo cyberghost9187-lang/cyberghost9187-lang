@@ -54,12 +54,28 @@ I'm Yasir. I design the screens behind support tickets, hotel bookings, courses 
 
 ## Product work
 
-| Product | What I designed | Platform |
-| :-- | :-- | :-- |
-| [**OvoWpp**](https://md-yasir-arafath.vercel.app/work/ovowpp/) | A WhatsApp CRM with campaigns, chatbots and a shared inbox | Web, Android, iOS |
-| [**ViserDesk**](https://md-yasir-arafath.vercel.app/work/viserdesk/) | Customer and agent sides of a multilingual helpdesk | Web |
-| [**ViserHotel**](https://md-yasir-arafath.vercel.app/work/viser-hotel/) | Guest booking, plus the admin screens hotel staff use | Web |
-| [**Vdemy**](https://md-yasir-arafath.vercel.app/work/vdemy/) | Course discovery, learner dashboard and instructor workspace | Web |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://md-yasir-arafath.vercel.app/work/ovowpp/"><img src="./assets/work-ovowpp.jpg" width="100%" alt="OvoWpp case study. Platform: Web, Android, iOS"></a>
+      <p>A WhatsApp CRM with campaigns, chatbots and a shared inbox.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://md-yasir-arafath.vercel.app/work/viserdesk/"><img src="./assets/work-viserdesk.jpg" width="100%" alt="ViserDesk case study. Platform: Web"></a>
+      <p>Customer and agent sides of a multilingual helpdesk.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://md-yasir-arafath.vercel.app/work/viser-hotel/"><img src="./assets/work-viserhotel.jpg" width="100%" alt="ViserHotel case study. Platform: Web"></a>
+      <p>Guest booking, plus the admin screens hotel staff use.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://md-yasir-arafath.vercel.app/work/vdemy/"><img src="./assets/work-vdemy.jpg" width="100%" alt="Vdemy case study. Platform: Web"></a>
+      <p>Course discovery, learner dashboard and instructor workspace.</p>
+    </td>
+  </tr>
+</table>
 
 I work in Figma and hand off to developers in terms they can build from.
 
